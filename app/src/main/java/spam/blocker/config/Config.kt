@@ -8,7 +8,6 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.decodeFromStream
-import kotlinx.serialization.json.decodeFromString
 import kotlinx.serialization.json.encodeToStream
 import spam.blocker.G
 import spam.blocker.R
